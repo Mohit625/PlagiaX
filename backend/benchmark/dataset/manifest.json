@@ -1,0 +1,1052 @@
+{
+  "pairs": [
+    {
+      "pair_id": "p001",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p002",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p003",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p004",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p005",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p006",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p007",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p008",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p009",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p010",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p011",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p012",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p013",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p014",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p015",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p016",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p017",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p018",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p019",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p020",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p021",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p022",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p023",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p024",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p025",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p026",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p027",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p028",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p029",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p030",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p031",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p032",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p033",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p034",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p035",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p036",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p037",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p038",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p039",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p040",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p041",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p042",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p043",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p044",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p045",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p046",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p047",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p048",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p049",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p050",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p051",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p052",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p053",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p054",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p055",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p056",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p057",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p058",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p059",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p060",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p061",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p062",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p063",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p064",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p065",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p066",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p067",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p068",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p069",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p070",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p071",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p072",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p073",
+      "category": "original_vs_original",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/original_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p074",
+      "category": "original_vs_copied",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/copied_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p075",
+      "category": "original_vs_human_rewritten",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/human_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p076",
+      "category": "original_vs_ai_rewritten",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/ai_rewritten_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p077",
+      "category": "original_vs_original",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/original_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p078",
+      "category": "original_vs_copied",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/copied_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p079",
+      "category": "original_vs_human_rewritten",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/human_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p080",
+      "category": "original_vs_ai_rewritten",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/ai_rewritten_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p081",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_python.py",
+      "file_b": "problems/fibonacci_memo/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p082",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "file_a": "problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p083",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/binary_search/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p084",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "file_a": "problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/binary_search/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p085",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_python.py",
+      "file_b": "problems/bubble_sort/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p086",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "file_a": "problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p087",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_python.py",
+      "file_b": "problems/merge_sort/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p088",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "file_a": "problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p089",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_python.py",
+      "file_b": "problems/prefix_sum_queries/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p090",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "file_a": "problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p091",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/max_subarray_kadane/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p092",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "file_a": "problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p093",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/knapsack_01/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p094",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "file_a": "problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p095",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p096",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "file_a": "problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p097",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_connected_components/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p098",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "file_a": "problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/original_cpp.cpp",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p099",
+      "category": "unrelated",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_python.py",
+      "file_b": "problems/factorial_recursive/original_python.py",
+      "label_plagiarized": false
+    },
+    {
+      "pair_id": "p100",
+      "category": "unrelated",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "file_a": "problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/original_cpp.cpp",
+      "label_plagiarized": false
+    }
+  ],
+  "variant_status": [
+    {
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "binary_search",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": false
+    },
+    {
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "merge_sort",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": false
+    },
+    {
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": false
+    },
+    {
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_llm_used": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    },
+    {
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "copied_valid": true,
+      "human_valid": true,
+      "ai_valid": true
+    }
+  ]
+}

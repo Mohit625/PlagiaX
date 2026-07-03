@@ -1,0 +1,1704 @@
+{
+  "pairs": [
+    {
+      "pair_id": "p1001",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1002",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1003",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1004",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1005",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "binary_search",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1006",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1007",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1008",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1009",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1010",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1011",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1012",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1013",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1014",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1015",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1016",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1017",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1018",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1019",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/qwen_qwen3.6_27b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1020",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "model": "qwen/qwen3.6-27b",
+      "file_a": "../dataset/problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/qwen_qwen3.6_27b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1021",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1022",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1023",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1024",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1025",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "binary_search",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1026",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1027",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1028",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1029",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1030",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1031",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1032",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1033",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1034",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1035",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1036",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1037",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1038",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1039",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/llama_3.3_70b_versatile/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1040",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "model": "llama-3.3-70b-versatile",
+      "file_a": "../dataset/problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/llama_3.3_70b_versatile/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1041",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1042",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1043",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1044",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1045",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "binary_search",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1046",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1047",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1048",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1049",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1050",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1051",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1052",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1053",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1054",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1055",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1056",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1057",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1058",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1059",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/meta_llama_llama_4_scout_17b_16e_instruct/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1060",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+      "file_a": "../dataset/problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/meta_llama_llama_4_scout_17b_16e_instruct/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1061",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1062",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1063",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1064",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1065",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "binary_search",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1066",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1067",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1068",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1069",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1070",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1071",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1072",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1073",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1074",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1075",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1076",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1077",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1078",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1079",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/openai_gpt_oss_120b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1080",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "model": "openai/gpt-oss-120b",
+      "file_a": "../dataset/problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/openai_gpt_oss_120b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1081",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "factorial_recursive",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/factorial_recursive/original_python.py",
+      "file_b": "problems/factorial_recursive/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1082",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "factorial_recursive",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/factorial_recursive/original_cpp.cpp",
+      "file_b": "problems/factorial_recursive/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1083",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "fibonacci_memo",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_python.py",
+      "file_b": "problems/fibonacci_memo/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1084",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "fibonacci_memo",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/fibonacci_memo/original_cpp.cpp",
+      "file_b": "problems/fibonacci_memo/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1085",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "binary_search",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/binary_search/original_python.py",
+      "file_b": "problems/binary_search/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1086",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "binary_search",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/binary_search/original_cpp.cpp",
+      "file_b": "problems/binary_search/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1087",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "bubble_sort",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/bubble_sort/original_python.py",
+      "file_b": "problems/bubble_sort/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1088",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "bubble_sort",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/bubble_sort/original_cpp.cpp",
+      "file_b": "problems/bubble_sort/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1089",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "merge_sort",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/merge_sort/original_python.py",
+      "file_b": "problems/merge_sort/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1090",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "merge_sort",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/merge_sort/original_cpp.cpp",
+      "file_b": "problems/merge_sort/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1091",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "prefix_sum_queries",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_python.py",
+      "file_b": "problems/prefix_sum_queries/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1092",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "prefix_sum_queries",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/prefix_sum_queries/original_cpp.cpp",
+      "file_b": "problems/prefix_sum_queries/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1093",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "max_subarray_kadane",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_python.py",
+      "file_b": "problems/max_subarray_kadane/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1094",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "max_subarray_kadane",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/max_subarray_kadane/original_cpp.cpp",
+      "file_b": "problems/max_subarray_kadane/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1095",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "knapsack_01",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/knapsack_01/original_python.py",
+      "file_b": "problems/knapsack_01/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1096",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "knapsack_01",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/knapsack_01/original_cpp.cpp",
+      "file_b": "problems/knapsack_01/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1097",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_python.py",
+      "file_b": "problems/graph_bfs_shortest_path/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1098",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_bfs_shortest_path",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/graph_bfs_shortest_path/original_cpp.cpp",
+      "file_b": "problems/graph_bfs_shortest_path/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1099",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "python",
+      "problem_id": "graph_connected_components",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/graph_connected_components/original_python.py",
+      "file_b": "problems/graph_connected_components/openai_gpt_oss_20b/ai_python.py",
+      "label_plagiarized": true
+    },
+    {
+      "pair_id": "p1100",
+      "category": "original_vs_ai_rewritten_phase3",
+      "language": "cpp",
+      "problem_id": "graph_connected_components",
+      "model": "openai/gpt-oss-20b",
+      "file_a": "../dataset/problems/graph_connected_components/original_cpp.cpp",
+      "file_b": "problems/graph_connected_components/openai_gpt_oss_20b/ai_cpp.cpp",
+      "label_plagiarized": true
+    }
+  ],
+  "statuses": [
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "merge_sort",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "model": "qwen/qwen3.6-27b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "merge_sort",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "model": "llama-3.3-70b-versatile"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "merge_sort",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "merge_sort",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "model": "openai/gpt-oss-120b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "factorial_recursive",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "fibonacci_memo",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "binary_search",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "bubble_sort",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "error": "empty response from model",
+      "problem_id": "bubble_sort",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "merge_sort",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "merge_sort",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "error": "empty response from model",
+      "problem_id": "prefix_sum_queries",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "prefix_sum_queries",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "max_subarray_kadane",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "knapsack_01",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": false,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_bfs_shortest_path",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "python",
+      "model": "openai/gpt-oss-20b"
+    },
+    {
+      "written": true,
+      "valid": true,
+      "problem_id": "graph_connected_components",
+      "language": "cpp",
+      "model": "openai/gpt-oss-20b"
+    }
+  ]
+}

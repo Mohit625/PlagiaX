@@ -1,0 +1,14 @@
+fastapi>=0.138
+python-dotenv>=1.0
+uvicorn[standard]>=0.49
+sqlalchemy>=2.0.51
+pydantic>=2.13
+python-multipart>=0.0.32
+tree-sitter>=0.25
+tree-sitter-cpp>=0.23
+groq>=0.13
+torch>=2.0
+sentence-transformers>=3.0
+scikit-learn>=1.5
+pytest>=8.3
+httpx>=0.27

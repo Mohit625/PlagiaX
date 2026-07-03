@@ -1,0 +1,51 @@
+{
+  "weights": {
+    "token": 0.2950102632791244,
+    "ast": 0.4739904736979791,
+    "jplag": 0.0,
+    "embedding": 0.0,
+    "pdg": 0.0,
+    "ai_rewrite": 0.23099926302289647
+  },
+  "lr_result": {
+    "coef": [
+      19.89872111599691,
+      31.971105489409496,
+      -4.194510574090943,
+      -16.634970525926416,
+      -14.113949281051715,
+      15.581118642453344
+    ],
+    "intercept": 17.232993325542953,
+    "feature_names": [
+      "token",
+      "ast",
+      "jplag",
+      "embedding",
+      "pdg",
+      "ai_rewrite"
+    ],
+    "normalised_weights": {
+      "token": 0.2950102632791244,
+      "ast": 0.4739904736979791,
+      "jplag": 0.0,
+      "embedding": 0.0,
+      "pdg": 0.0,
+      "ai_rewrite": 0.23099926302289647
+    },
+    "cv_f1": 0.906471004204875
+  },
+  "perf_manual": {
+    "accuracy": 0.8,
+    "precision": 0.9839,
+    "recall": 0.7625,
+    "f1": 0.8592
+  },
+  "perf_calibrated": {
+    "accuracy": 0.91,
+    "precision": 1.0,
+    "recall": 0.8875,
+    "f1": 0.9404
+  },
+  "note": "Auto-loaded by app/config._load_calibrated_weights()"
+}

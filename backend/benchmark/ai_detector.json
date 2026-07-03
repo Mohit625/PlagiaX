@@ -1,0 +1,43 @@
+{
+  "coef": [
+    -2.754994460567538,
+    -4.556091026749067,
+    3.852672905281254,
+    -0.011578037429790038,
+    0.0,
+    0.0,
+    6.195997706177424,
+    -0.3356255046607884,
+    1.7986468454612572,
+    0.4784339511641786,
+    0.7190492979235541
+  ],
+  "intercept": -1.9440152133189765,
+  "feature_names": [
+    "semantic_structural_gap",
+    "token_sim",
+    "ast_sim",
+    "embedding_sim",
+    "recursion_change",
+    "recursion_removed",
+    "function_decomposition",
+    "code_length_ratio",
+    "identifier_length_increase",
+    "low_structural_high_semantic",
+    "both_signals_low"
+  ],
+  "normalised_weights": {
+    "semantic_structural_gap": 0.0,
+    "token_sim": 0.0,
+    "ast_sim": 0.29534164546545655,
+    "embedding_sim": 0.0,
+    "recursion_change": 0.0,
+    "recursion_removed": 0.0,
+    "function_decomposition": 0.47497833395982136,
+    "code_length_ratio": 0.0,
+    "identifier_length_increase": 0.13788227861794056,
+    "low_structural_high_semantic": 0.036676217747338986,
+    "both_signals_low": 0.05512152420944248
+  },
+  "cv_f1": 0.8045852939331201
+}
